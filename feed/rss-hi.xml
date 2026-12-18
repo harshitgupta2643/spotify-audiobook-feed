@@ -1,0 +1,161 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:spotify="http://www.spotify.com/ns/rss" version="2.0">
+  <channel>
+    <title>आधी रात के पन्ने: दैनिक ऑडियो कहानियाँ</title>
+    <link>https://harshitgupta2643.github.io/spotify-audiobook-feed</link>
+    <language>hi-in</language>
+    <copyright>© 2026 Midnight Chapters Studio</copyright>
+    <description>यह एपिसोड डिजिटल आवाज़ (AI narration) द्वारा सुनाया गया है। अंग्रेज़ी और हिंदी में रोज़ाना नई धारावाहिक ऑडियो कहानियाँ। हर कहानी 7 जुड़े हुए एपिसोड में पूरी होती है, फिर एक नई कहानी शुरू होती है।</description>
+    <lastBuildDate>Fri, 18 Dec 2026 22:10:02 +0000</lastBuildDate>
+    <generator>Spotify Audiobook Studio</generator>
+    <atom:link href="https://harshitgupta2643.github.io/spotify-audiobook-feed/feed/rss-hi.xml" rel="self" type="application/rss+xml" />
+    <itunes:author>Harshit Gupta</itunes:author>
+    <itunes:summary>यह एपिसोड डिजिटल आवाज़ (AI narration) द्वारा सुनाया गया है। अंग्रेज़ी और हिंदी में रोज़ाना नई धारावाहिक ऑडियो कहानियाँ। हर कहानी 7 जुड़े हुए एपिसोड में पूरी होती है, फिर एक नई कहानी शुरू होती है।</itunes:summary>
+    <itunes:type>episodic</itunes:type>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:image href="https://harshitgupta2643.github.io/spotify-audiobook-feed/feed/cover.svg" />
+    <itunes:owner>
+      <itunes:name>Harshit Gupta</itunes:name>
+      <itunes:email>creator@example.com</itunes:email>
+    </itunes:owner>
+    <itunes:category text="Fiction">
+      <itunes:category text="Drama" />
+    </itunes:category>
+    <spotify:limit recentCount="100" />
+    <item>
+      <title>सोई हुई नदियों का नक्शानवीस — कड़ी 2/7: हाशिये की गूँज</title>
+      <description>यह एपिसोड डिजिटल आवाज़ (AI narration) द्वारा सुनाया गया है। [Hindi • Mythological Fantasy • सोई हुई नदियों का नक्शानवीस • कड़ी 2/7] कड़ी 2/7: पिछली घटनाओं से जुड़ते हुए आर्यन वत्स और नीलाक्षी एक नए रहस्य के करीब पहुँचते हैं। Recap: पिछली कड़ी 'पहला संकेत' में हमने देखा था कि ठीक उसी वक्त आर्यन वत्स को दीवार के पीछे से गुरु कोविद की जानी-पहचानी आवाज़ सुनाई दी और एक नया रास्ता खुल गया।</description>
+      <guid isPermaLink="false">urn:uuid:bfb3d069-0179-4b0b-859d-bfed921cd4f2</guid>
+      <pubDate>Fri, 18 Dec 2026 19:45:56 +0000</pubDate>
+      <enclosure url="https://harshitgupta2643.github.io/spotify-audiobook-feed/audio/hi-s002-mythic_fantasy-2_ep02_g0018.m4a" length="329326" type="audio/mp4" />
+      <itunes:title>सोई हुई नदियों का नक्शानवीस — कड़ी 2/7: हाशिये की गूँज</itunes:title>
+      <itunes:author>Harshit Gupta</itunes:author>
+      <itunes:summary>यह एपिसोड डिजिटल आवाज़ (AI narration) द्वारा सुनाया गया है। [Hindi • Mythological Fantasy • सोई हुई नदियों का नक्शानवीस • कड़ी 2/7] कड़ी 2/7: पिछली घटनाओं से जुड़ते हुए आर्यन वत्स और नीलाक्षी एक नए रहस्य के करीब पहुँचते हैं। Recap: पिछली कड़ी 'पहला संकेत' में हमने देखा था कि ठीक उसी वक्त आर्यन वत्स को दीवार के पीछे से गुरु कोविद की जानी-पहचानी आवाज़ सुनाई दी और एक नया रास्ता खुल गया।</itunes:summary>
+      <itunes:duration>00:01:13</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:season>2</itunes:season>
+      <itunes:episode>2</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>सोई हुई नदियों का नक्शानवीस — कड़ी 1/7: पहला संकेत</title>
+      <description>यह एपिसोड डिजिटल आवाज़ (AI narration) द्वारा सुनाया गया है। [Hindi • Mythological Fantasy • सोई हुई नदियों का नक्शानवीस • कड़ी 1/7] कड़ी 1/7: पिछली घटनाओं से जुड़ते हुए आर्यन वत्स और नीलाक्षी एक नए रहस्य के करीब पहुँचते हैं।</description>
+      <guid isPermaLink="false">urn:uuid:a701d311-ce4a-4ae9-921e-edcc92b3938f</guid>
+      <pubDate>Fri, 18 Dec 2026 19:45:53 +0000</pubDate>
+      <enclosure url="https://harshitgupta2643.github.io/spotify-audiobook-feed/audio/hi-s002-mythic_fantasy-2_ep01_g0016.m4a" length="347948" type="audio/mp4" />
+      <itunes:title>सोई हुई नदियों का नक्शानवीस — कड़ी 1/7: पहला संकेत</itunes:title>
+      <itunes:author>Harshit Gupta</itunes:author>
+      <itunes:summary>यह एपिसोड डिजिटल आवाज़ (AI narration) द्वारा सुनाया गया है। [Hindi • Mythological Fantasy • सोई हुई नदियों का नक्शानवीस • कड़ी 1/7] कड़ी 1/7: पिछली घटनाओं से जुड़ते हुए आर्यन वत्स और नीलाक्षी एक नए रहस्य के करीब पहुँचते हैं।</itunes:summary>
+      <itunes:duration>00:01:17</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:season>2</itunes:season>
+      <itunes:episode>1</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>कांच की यादों का बाज़ार — कड़ी 7/7: खुले दरवाज़े की सुबह</title>
+      <description>यह एपिसोड डिजिटल आवाज़ (AI narration) द्वारा सुनाया गया है। [Hindi • Sci-Fi Noir • कांच की यादों का बाज़ार • कड़ी 7/7] अंतिम कड़ी: मीरा सोलिस ने 'कांच की यादों का बाज़ार' का पूरा रहस्य सुलझाकर इस 7-कड़ियों की कहानी को पूरा किया। Recap: पिछली कड़ी 'घंटी बजने से पहले' में हमने देखा था कि ठीक उसी वक्त मीरा सोलिस को दीवार के पीछे से निदेशक देवराज की जानी-पहचानी आवाज़ सुनाई दी और एक नया रास्ता खुल गया।</description>
+      <guid isPermaLink="false">urn:uuid:5217fe61-c4a7-4a6b-a463-d25e6b179b01</guid>
+      <pubDate>Fri, 18 Dec 2026 19:45:48 +0000</pubDate>
+      <enclosure url="https://harshitgupta2643.github.io/spotify-audiobook-feed/audio/hi-s001-scifi_noir-1_ep07_g0014.m4a" length="385742" type="audio/mp4" />
+      <itunes:title>कांच की यादों का बाज़ार — कड़ी 7/7: खुले दरवाज़े की सुबह</itunes:title>
+      <itunes:author>Harshit Gupta</itunes:author>
+      <itunes:summary>यह एपिसोड डिजिटल आवाज़ (AI narration) द्वारा सुनाया गया है। [Hindi • Sci-Fi Noir • कांच की यादों का बाज़ार • कड़ी 7/7] अंतिम कड़ी: मीरा सोलिस ने 'कांच की यादों का बाज़ार' का पूरा रहस्य सुलझाकर इस 7-कड़ियों की कहानी को पूरा किया। Recap: पिछली कड़ी 'घंटी बजने से पहले' में हमने देखा था कि ठीक उसी वक्त मीरा सोलिस को दीवार के पीछे से निदेशक देवराज की जानी-पहचानी आवाज़ सुनाई दी और एक नया रास्ता खुल गया।</itunes:summary>
+      <itunes:duration>00:01:26</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:season>1</itunes:season>
+      <itunes:episode>7</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>कांच की यादों का बाज़ार — कड़ी 6/7: घंटी बजने से पहले</title>
+      <description>यह एपिसोड डिजिटल आवाज़ (AI narration) द्वारा सुनाया गया है। [Hindi • Sci-Fi Noir • कांच की यादों का बाज़ार • कड़ी 6/7] कड़ी 6/7: पिछली घटनाओं से जुड़ते हुए मीरा सोलिस और आरव सेन एक नए रहस्य के करीब पहुँचते हैं। Recap: पिछली कड़ी 'शांत काँच के नीचे' में हमने देखा था कि ठीक उसी वक्त मीरा सोलिस को दीवार के पीछे से निदेशक देवराज की जानी-पहचानी आवाज़ सुनाई दी और एक नया रास्ता खुल गया।</description>
+      <guid isPermaLink="false">urn:uuid:0d5098ec-8653-4c03-9719-0b5e7022dfb5</guid>
+      <pubDate>Fri, 18 Dec 2026 19:45:44 +0000</pubDate>
+      <enclosure url="https://harshitgupta2643.github.io/spotify-audiobook-feed/audio/hi-s001-scifi_noir-1_ep06_g0012.m4a" length="331902" type="audio/mp4" />
+      <itunes:title>कांच की यादों का बाज़ार — कड़ी 6/7: घंटी बजने से पहले</itunes:title>
+      <itunes:author>Harshit Gupta</itunes:author>
+      <itunes:summary>यह एपिसोड डिजिटल आवाज़ (AI narration) द्वारा सुनाया गया है। [Hindi • Sci-Fi Noir • कांच की यादों का बाज़ार • कड़ी 6/7] कड़ी 6/7: पिछली घटनाओं से जुड़ते हुए मीरा सोलिस और आरव सेन एक नए रहस्य के करीब पहुँचते हैं। Recap: पिछली कड़ी 'शांत काँच के नीचे' में हमने देखा था कि ठीक उसी वक्त मीरा सोलिस को दीवार के पीछे से निदेशक देवराज की जानी-पहचानी आवाज़ सुनाई दी और एक नया रास्ता खुल गया।</itunes:summary>
+      <itunes:duration>00:01:13</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:season>1</itunes:season>
+      <itunes:episode>6</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>कांच की यादों का बाज़ार — कड़ी 5/7: शांत काँच के नीचे</title>
+      <description>यह एपिसोड डिजिटल आवाज़ (AI narration) द्वारा सुनाया गया है। [Hindi • Sci-Fi Noir • कांच की यादों का बाज़ार • कड़ी 5/7] कड़ी 5/7: पिछली घटनाओं से जुड़ते हुए मीरा सोलिस और आरव सेन एक नए रहस्य के करीब पहुँचते हैं। Recap: पिछली कड़ी 'आधी घूमी हुई चाबी' में हमने देखा था कि ठीक उसी वक्त मीरा सोलिस को दीवार के पीछे से निदेशक देवराज की जानी-पहचानी आवाज़ सुनाई दी और एक नया रास्ता खुल गया।</description>
+      <guid isPermaLink="false">urn:uuid:580ebe5f-8c9d-4a6c-8b55-0f37aa4d57e0</guid>
+      <pubDate>Fri, 18 Dec 2026 19:45:41 +0000</pubDate>
+      <enclosure url="https://harshitgupta2643.github.io/spotify-audiobook-feed/audio/hi-s001-scifi_noir-1_ep05_g0010.m4a" length="331393" type="audio/mp4" />
+      <itunes:title>कांच की यादों का बाज़ार — कड़ी 5/7: शांत काँच के नीचे</itunes:title>
+      <itunes:author>Harshit Gupta</itunes:author>
+      <itunes:summary>यह एपिसोड डिजिटल आवाज़ (AI narration) द्वारा सुनाया गया है। [Hindi • Sci-Fi Noir • कांच की यादों का बाज़ार • कड़ी 5/7] कड़ी 5/7: पिछली घटनाओं से जुड़ते हुए मीरा सोलिस और आरव सेन एक नए रहस्य के करीब पहुँचते हैं। Recap: पिछली कड़ी 'आधी घूमी हुई चाबी' में हमने देखा था कि ठीक उसी वक्त मीरा सोलिस को दीवार के पीछे से निदेशक देवराज की जानी-पहचानी आवाज़ सुनाई दी और एक नया रास्ता खुल गया।</itunes:summary>
+      <itunes:duration>00:01:13</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:season>1</itunes:season>
+      <itunes:episode>5</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>कांच की यादों का बाज़ार — कड़ी 4/7: आधी घूमी हुई चाबी</title>
+      <description>यह एपिसोड डिजिटल आवाज़ (AI narration) द्वारा सुनाया गया है। [Hindi • Sci-Fi Noir • कांच की यादों का बाज़ार • कड़ी 4/7] कड़ी 4/7: पिछली घटनाओं से जुड़ते हुए मीरा सोलिस और आरव सेन एक नए रहस्य के करीब पहुँचते हैं। Recap: पिछली कड़ी 'लहरों का राज़' में हमने देखा था कि ठीक उसी वक्त मीरा सोलिस को दीवार के पीछे से निदेशक देवराज की जानी-पहचानी आवाज़ सुनाई दी और एक नया रास्ता खुल गया।</description>
+      <guid isPermaLink="false">urn:uuid:99a734bd-6ced-4f84-bb8c-7c71a2bbb277</guid>
+      <pubDate>Fri, 18 Dec 2026 19:45:38 +0000</pubDate>
+      <enclosure url="https://harshitgupta2643.github.io/spotify-audiobook-feed/audio/hi-s001-scifi_noir-1_ep04_g0008.m4a" length="326132" type="audio/mp4" />
+      <itunes:title>कांच की यादों का बाज़ार — कड़ी 4/7: आधी घूमी हुई चाबी</itunes:title>
+      <itunes:author>Harshit Gupta</itunes:author>
+      <itunes:summary>यह एपिसोड डिजिटल आवाज़ (AI narration) द्वारा सुनाया गया है। [Hindi • Sci-Fi Noir • कांच की यादों का बाज़ार • कड़ी 4/7] कड़ी 4/7: पिछली घटनाओं से जुड़ते हुए मीरा सोलिस और आरव सेन एक नए रहस्य के करीब पहुँचते हैं। Recap: पिछली कड़ी 'लहरों का राज़' में हमने देखा था कि ठीक उसी वक्त मीरा सोलिस को दीवार के पीछे से निदेशक देवराज की जानी-पहचानी आवाज़ सुनाई दी और एक नया रास्ता खुल गया।</itunes:summary>
+      <itunes:duration>00:01:12</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:season>1</itunes:season>
+      <itunes:episode>4</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>कांच की यादों का बाज़ार — कड़ी 3/7: लहरों का राज़</title>
+      <description>यह एपिसोड डिजिटल आवाज़ (AI narration) द्वारा सुनाया गया है। [Hindi • Sci-Fi Noir • कांच की यादों का बाज़ार • कड़ी 3/7] कड़ी 3/7: पिछली घटनाओं से जुड़ते हुए मीरा सोलिस और आरव सेन एक नए रहस्य के करीब पहुँचते हैं। Recap: पिछली कड़ी 'हाशिये की गूँज' में हमने देखा था कि ठीक उसी वक्त मीरा सोलिस को दीवार के पीछे से निदेशक देवराज की जानी-पहचानी आवाज़ सुनाई दी और एक नया रास्ता खुल गया।</description>
+      <guid isPermaLink="false">urn:uuid:f087600e-1b11-41cc-a153-87603f2d47f2</guid>
+      <pubDate>Fri, 18 Dec 2026 19:45:34 +0000</pubDate>
+      <enclosure url="https://harshitgupta2643.github.io/spotify-audiobook-feed/audio/hi-s001-scifi_noir-1_ep03_g0006.m4a" length="328279" type="audio/mp4" />
+      <itunes:title>कांच की यादों का बाज़ार — कड़ी 3/7: लहरों का राज़</itunes:title>
+      <itunes:author>Harshit Gupta</itunes:author>
+      <itunes:summary>यह एपिसोड डिजिटल आवाज़ (AI narration) द्वारा सुनाया गया है। [Hindi • Sci-Fi Noir • कांच की यादों का बाज़ार • कड़ी 3/7] कड़ी 3/7: पिछली घटनाओं से जुड़ते हुए मीरा सोलिस और आरव सेन एक नए रहस्य के करीब पहुँचते हैं। Recap: पिछली कड़ी 'हाशिये की गूँज' में हमने देखा था कि ठीक उसी वक्त मीरा सोलिस को दीवार के पीछे से निदेशक देवराज की जानी-पहचानी आवाज़ सुनाई दी और एक नया रास्ता खुल गया।</itunes:summary>
+      <itunes:duration>00:01:13</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:season>1</itunes:season>
+      <itunes:episode>3</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>कांच की यादों का बाज़ार — कड़ी 2/7: हाशिये की गूँज</title>
+      <description>यह एपिसोड डिजिटल आवाज़ (AI narration) द्वारा सुनाया गया है। [Hindi • Sci-Fi Noir • कांच की यादों का बाज़ार • कड़ी 2/7] कड़ी 2/7: पिछली घटनाओं से जुड़ते हुए मीरा सोलिस और आरव सेन एक नए रहस्य के करीब पहुँचते हैं। Recap: पिछली कड़ी 'पहला संकेत' में हमने देखा था कि ठीक उसी वक्त मीरा सोलिस को दीवार के पीछे से निदेशक देवराज की जानी-पहचानी आवाज़ सुनाई दी और एक नया रास्ता खुल गया।</description>
+      <guid isPermaLink="false">urn:uuid:5fa4f181-1f9e-4186-aa46-1fd6be47bc96</guid>
+      <pubDate>Fri, 18 Dec 2026 19:09:58 +0000</pubDate>
+      <enclosure url="https://harshitgupta2643.github.io/spotify-audiobook-feed/audio/hi-s001-scifi_noir-1_ep02_g0004.m4a" length="332263" type="audio/mp4" />
+      <itunes:title>कांच की यादों का बाज़ार — कड़ी 2/7: हाशिये की गूँज</itunes:title>
+      <itunes:author>Harshit Gupta</itunes:author>
+      <itunes:summary>यह एपिसोड डिजिटल आवाज़ (AI narration) द्वारा सुनाया गया है। [Hindi • Sci-Fi Noir • कांच की यादों का बाज़ार • कड़ी 2/7] कड़ी 2/7: पिछली घटनाओं से जुड़ते हुए मीरा सोलिस और आरव सेन एक नए रहस्य के करीब पहुँचते हैं। Recap: पिछली कड़ी 'पहला संकेत' में हमने देखा था कि ठीक उसी वक्त मीरा सोलिस को दीवार के पीछे से निदेशक देवराज की जानी-पहचानी आवाज़ सुनाई दी और एक नया रास्ता खुल गया।</itunes:summary>
+      <itunes:duration>00:01:14</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:season>1</itunes:season>
+      <itunes:episode>2</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>कांच की यादों का बाज़ार — कड़ी 1/7: पहला संकेत</title>
+      <description>यह एपिसोड डिजिटल आवाज़ (AI narration) द्वारा सुनाया गया है। [Hindi • Sci-Fi Noir • कांच की यादों का बाज़ार • कड़ी 1/7] कड़ी 1/7: पिछली घटनाओं से जुड़ते हुए मीरा सोलिस और आरव सेन एक नए रहस्य के करीब पहुँचते हैं।</description>
+      <guid isPermaLink="false">urn:uuid:ff4ee82b-dab6-472a-ac64-9b8d63942828</guid>
+      <pubDate>Fri, 18 Dec 2026 18:48:40 +0000</pubDate>
+      <enclosure url="https://harshitgupta2643.github.io/spotify-audiobook-feed/audio/hi-s001-scifi_noir-1_ep01_g0002.m4a" length="367643" type="audio/mp4" />
+      <itunes:title>कांच की यादों का बाज़ार — कड़ी 1/7: पहला संकेत</itunes:title>
+      <itunes:author>Harshit Gupta</itunes:author>
+      <itunes:summary>यह एपिसोड डिजिटल आवाज़ (AI narration) द्वारा सुनाया गया है। [Hindi • Sci-Fi Noir • कांच की यादों का बाज़ार • कड़ी 1/7] कड़ी 1/7: पिछली घटनाओं से जुड़ते हुए मीरा सोलिस और आरव सेन एक नए रहस्य के करीब पहुँचते हैं।</itunes:summary>
+      <itunes:duration>00:01:22</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:season>1</itunes:season>
+      <itunes:episode>1</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+  </channel>
+</rss>
