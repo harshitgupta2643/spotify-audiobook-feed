@@ -6,7 +6,7 @@
     <language>en-us</language>
     <copyright>© 2026 Midnight Chapters Studio</copyright>
     <description>This episode is narrated by a digital voice. Original serialized audiobook stories released daily in both English and Hindi. Each story unfolds across 7 connected episodes before wrapping up and launching a brand-new title.</description>
-    <lastBuildDate>Fri, 18 Dec 2026 22:31:19 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 16:44:13 +0000</lastBuildDate>
     <generator>Spotify Audiobook Studio</generator>
     <atom:link href="https://harshitgupta2643.github.io/spotify-audiobook-feed/feed/rss.xml" rel="self" type="application/rss+xml" />
     <itunes:author>Harshit Gupta</itunes:author>
@@ -22,6 +22,51 @@
       <itunes:category text="Drama" />
     </itunes:category>
     <spotify:limit recentCount="100" />
+    <item>
+      <title>सोई हुई नदियों का नक्शानवीस — कड़ी 3/7: दीवार के पीछे का सच</title>
+      <description>यह एपिसोड डिजिटल आवाज़ (AI narration) द्वारा सुनाया गया है। [Hindi • Mythological Fantasy • सोई हुई नदियों का नक्शानवीस • कड़ी 3/7] आर्यन वत्स और नीलाक्षी तहखाने में गुरु कोविद की आवाज़ का पीछा करते हुए एक नए रहस्यमय द्वार तक पहुँचते हैं। वहाँ उन्हें पता चलता है कि उनका पुराना अंदाज़ा अधूरा था और ताँबे की घंटियों की घाटी के नीचे पानी की नहीं, बल्कि समय की एक पूरी धारा दबी हुई है। Recap: पिछली कड़ी में, आर्यन और नीलाक्षी ने पुराने नक्शों को जोड़कर एक छिपे हुए कमरे का पता लगाया था। ठीक तभी, दीवार के पीछे से गुरु कोविद की आवाज़ गूँजी और एक नया रास्ता खुल गया।</description>
+      <guid isPermaLink="false">urn:uuid:0ad041d2-05df-4d27-9488-95874552579b</guid>
+      <pubDate>Sat, 19 Dec 2026 06:48:25 +0000</pubDate>
+      <enclosure url="https://harshitgupta2643.github.io/spotify-audiobook-feed/audio/hi-s002-mythic_fantasy-2_ep03_g0022_regen20261219064822624911.m4a" length="648100" type="audio/mp4" />
+      <itunes:title>सोई हुई नदियों का नक्शानवीस — कड़ी 3/7: दीवार के पीछे का सच</itunes:title>
+      <itunes:author>Harshit Gupta</itunes:author>
+      <itunes:summary>यह एपिसोड डिजिटल आवाज़ (AI narration) द्वारा सुनाया गया है। [Hindi • Mythological Fantasy • सोई हुई नदियों का नक्शानवीस • कड़ी 3/7] आर्यन वत्स और नीलाक्षी तहखाने में गुरु कोविद की आवाज़ का पीछा करते हुए एक नए रहस्यमय द्वार तक पहुँचते हैं। वहाँ उन्हें पता चलता है कि उनका पुराना अंदाज़ा अधूरा था और ताँबे की घंटियों की घाटी के नीचे पानी की नहीं, बल्कि समय की एक पूरी धारा दबी हुई है। Recap: पिछली कड़ी में, आर्यन और नीलाक्षी ने पुराने नक्शों को जोड़कर एक छिपे हुए कमरे का पता लगाया था। ठीक तभी, दीवार के पीछे से गुरु कोविद की आवाज़ गूँजी और एक नया रास्ता खुल गया।</itunes:summary>
+      <itunes:duration>00:02:31</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:season>2</itunes:season>
+      <itunes:episode>3</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>The Cartographer of Sleeping Rivers — Ep 5/7: The Ledger of Silt and Stars</title>
+      <description>This episode is narrated by a digital voice. [English • Mythological Fantasy • The Cartographer of Sleeping Rivers • Ep 5/7] Arin, Sera, and Elder Corin race against the impending solstice to decode the true origin of the valley's disappearing waters before the last riverbed dries forever. Recap: Previously on The Cartographer of Sleeping Rivers, Arin and Sera discovered that Elder Corin's hidden archive held the sorrowful history of the valley's vanishing waters. Just as a map of the impending solstice drought revealed itself, the room was plunged into absolute darkness.</description>
+      <guid isPermaLink="false">urn:uuid:44a23391-4bcd-46b3-b433-ea3e62ca8e88</guid>
+      <pubDate>Sat, 19 Dec 2026 06:47:44 +0000</pubDate>
+      <enclosure url="https://harshitgupta2643.github.io/spotify-audiobook-feed/audio/en-s002-the-cartographer-of-sleeping-rivers_ep05_g0021.m4a" length="890375" type="audio/mp4" />
+      <itunes:title>The Cartographer of Sleeping Rivers — Ep 5/7: The Ledger of Silt and Stars</itunes:title>
+      <itunes:author>Harshit Gupta</itunes:author>
+      <itunes:summary>This episode is narrated by a digital voice. [English • Mythological Fantasy • The Cartographer of Sleeping Rivers • Ep 5/7] Arin, Sera, and Elder Corin race against the impending solstice to decode the true origin of the valley's disappearing waters before the last riverbed dries forever. Recap: Previously on The Cartographer of Sleeping Rivers, Arin and Sera discovered that Elder Corin's hidden archive held the sorrowful history of the valley's vanishing waters. Just as a map of the impending solstice drought revealed itself, the room was plunged into absolute darkness.</itunes:summary>
+      <itunes:duration>00:03:30</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:season>2</itunes:season>
+      <itunes:episode>5</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>The Cartographer of Sleeping Rivers — Ep 4/7: The Mason's Ledger</title>
+      <description>This episode is narrated by a digital voice. [English • Mythological Fantasy • The Cartographer of Sleeping Rivers • Ep 4/7] Arin Vale and Sera of the Reed discover that Elder Corin's hidden room holds not a conspiracy, but a heartbreaking archive of the valley's forgotten rivers. The emotional stakes shift from suspicion to sorrow as they realize the old mason has been carrying the weight of the vanishing waters all alone. Recap: Previously on The Cartographer of Sleeping Rivers, Arin and Sera found a folded note bearing Elder Corin's quiet initials. Just as the final clue clicked into place, Arin noticed a second mark pointing straight toward Elder Corin's hidden room, and a quiet voice answered from behind the door.</description>
+      <guid isPermaLink="false">urn:uuid:4b780d3f-e2f6-41cd-8b8d-3c3b0f85f85f</guid>
+      <pubDate>Sat, 19 Dec 2026 06:46:38 +0000</pubDate>
+      <enclosure url="https://harshitgupta2643.github.io/spotify-audiobook-feed/audio/en-s002-the-cartographer-of-sleeping-rivers_ep04_g0020.m4a" length="1114019" type="audio/mp4" />
+      <itunes:title>The Cartographer of Sleeping Rivers — Ep 4/7: The Mason's Ledger</itunes:title>
+      <itunes:author>Harshit Gupta</itunes:author>
+      <itunes:summary>This episode is narrated by a digital voice. [English • Mythological Fantasy • The Cartographer of Sleeping Rivers • Ep 4/7] Arin Vale and Sera of the Reed discover that Elder Corin's hidden room holds not a conspiracy, but a heartbreaking archive of the valley's forgotten rivers. The emotional stakes shift from suspicion to sorrow as they realize the old mason has been carrying the weight of the vanishing waters all alone. Recap: Previously on The Cartographer of Sleeping Rivers, Arin and Sera found a folded note bearing Elder Corin's quiet initials. Just as the final clue clicked into place, Arin noticed a second mark pointing straight toward Elder Corin's hidden room, and a quiet voice answered from behind the door.</itunes:summary>
+      <itunes:duration>00:04:25</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:season>2</itunes:season>
+      <itunes:episode>4</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>The Cartographer of Sleeping Rivers — Ep 3/7: What the Tide Kept</title>
       <description>This episode is narrated by a digital voice. [English • Mythological Fantasy • The Cartographer of Sleeping Rivers • Ep 3/7] Episode 3 of 7: Following the previous chapter, Arin Vale and Sera of the Reed uncover a decisive turn leading toward the finale. Recap: Previously on The Cartographer of Sleeping Rivers, in Echoes in the Margin, just as the final clue clicked into place, Arin Vale noticed a second mark pointing straight toward Elder Corin's hidden room — and a quiet voice answered from behind the door.</description>

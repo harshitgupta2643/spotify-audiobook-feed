@@ -6,7 +6,7 @@
     <language>hi-in</language>
     <copyright>© 2026 Midnight Chapters Studio</copyright>
     <description>यह एपिसोड डिजिटल आवाज़ (AI narration) द्वारा सुनाया गया है। अंग्रेज़ी और हिंदी में रोज़ाना नई धारावाहिक ऑडियो कहानियाँ। हर कहानी 7 जुड़े हुए एपिसोड में पूरी होती है, फिर एक नई कहानी शुरू होती है।</description>
-    <lastBuildDate>Fri, 18 Dec 2026 22:31:19 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 16:44:13 +0000</lastBuildDate>
     <generator>Spotify Audiobook Studio</generator>
     <atom:link href="https://harshitgupta2643.github.io/spotify-audiobook-feed/feed/rss-hi.xml" rel="self" type="application/rss+xml" />
     <itunes:author>Harshit Gupta</itunes:author>
@@ -22,6 +22,21 @@
       <itunes:category text="Drama" />
     </itunes:category>
     <spotify:limit recentCount="100" />
+    <item>
+      <title>सोई हुई नदियों का नक्शानवीस — कड़ी 3/7: दीवार के पीछे का सच</title>
+      <description>यह एपिसोड डिजिटल आवाज़ (AI narration) द्वारा सुनाया गया है। [Hindi • Mythological Fantasy • सोई हुई नदियों का नक्शानवीस • कड़ी 3/7] आर्यन वत्स और नीलाक्षी तहखाने में गुरु कोविद की आवाज़ का पीछा करते हुए एक नए रहस्यमय द्वार तक पहुँचते हैं। वहाँ उन्हें पता चलता है कि उनका पुराना अंदाज़ा अधूरा था और ताँबे की घंटियों की घाटी के नीचे पानी की नहीं, बल्कि समय की एक पूरी धारा दबी हुई है। Recap: पिछली कड़ी में, आर्यन और नीलाक्षी ने पुराने नक्शों को जोड़कर एक छिपे हुए कमरे का पता लगाया था। ठीक तभी, दीवार के पीछे से गुरु कोविद की आवाज़ गूँजी और एक नया रास्ता खुल गया।</description>
+      <guid isPermaLink="false">urn:uuid:0ad041d2-05df-4d27-9488-95874552579b</guid>
+      <pubDate>Sat, 19 Dec 2026 06:48:25 +0000</pubDate>
+      <enclosure url="https://harshitgupta2643.github.io/spotify-audiobook-feed/audio/hi-s002-mythic_fantasy-2_ep03_g0022_regen20261219064822624911.m4a" length="648100" type="audio/mp4" />
+      <itunes:title>सोई हुई नदियों का नक्शानवीस — कड़ी 3/7: दीवार के पीछे का सच</itunes:title>
+      <itunes:author>Harshit Gupta</itunes:author>
+      <itunes:summary>यह एपिसोड डिजिटल आवाज़ (AI narration) द्वारा सुनाया गया है। [Hindi • Mythological Fantasy • सोई हुई नदियों का नक्शानवीस • कड़ी 3/7] आर्यन वत्स और नीलाक्षी तहखाने में गुरु कोविद की आवाज़ का पीछा करते हुए एक नए रहस्यमय द्वार तक पहुँचते हैं। वहाँ उन्हें पता चलता है कि उनका पुराना अंदाज़ा अधूरा था और ताँबे की घंटियों की घाटी के नीचे पानी की नहीं, बल्कि समय की एक पूरी धारा दबी हुई है। Recap: पिछली कड़ी में, आर्यन और नीलाक्षी ने पुराने नक्शों को जोड़कर एक छिपे हुए कमरे का पता लगाया था। ठीक तभी, दीवार के पीछे से गुरु कोविद की आवाज़ गूँजी और एक नया रास्ता खुल गया।</itunes:summary>
+      <itunes:duration>00:02:31</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:season>2</itunes:season>
+      <itunes:episode>3</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>सोई हुई नदियों का नक्शानवीस — कड़ी 2/7: हाशिये की गूँज</title>
       <description>यह एपिसोड डिजिटल आवाज़ (AI narration) द्वारा सुनाया गया है। [Hindi • Mythological Fantasy • सोई हुई नदियों का नक्शानवीस • कड़ी 2/7] कड़ी 2/7: पिछली घटनाओं से जुड़ते हुए आर्यन वत्स और नीलाक्षी एक नए रहस्य के करीब पहुँचते हैं। Recap: पिछली कड़ी 'पहला संकेत' में हमने देखा था कि ठीक उसी वक्त आर्यन वत्स को दीवार के पीछे से गुरु कोविद की जानी-पहचानी आवाज़ सुनाई दी और एक नया रास्ता खुल गया।</description>
